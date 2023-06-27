@@ -40,4 +40,4 @@ auth_level smallint DEFAULT 0);
 - Step 6: Restart Kong.
 
 <br>
-More information on [README file]("https://github.com/SayNop/kong_jwt_url_auth/blob/main/README.md")
+More information on ["README file"]("https://github.com/SayNop/kong_jwt_url_auth/blob/main/README.md")
