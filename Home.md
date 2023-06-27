@@ -5,7 +5,7 @@
 - Postgresql Version: 9.6.24
 - Redis Version: 5.0.4
 
-## Install Plugins
+## Install Plugin
 - Step 0: Make sure all dependencies are installed. (Kong, Postgresql, Redis)
 
 - Step 1: Download the zip and unzip to get plugin folder.
